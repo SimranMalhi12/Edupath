@@ -1,0 +1,10 @@
+{
+  "extends": "./frontend/node_modules/expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx"
+  ]
+}

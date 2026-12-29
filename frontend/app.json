@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "EduPath",
+    "slug": "edupath",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4F46E5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kushalpathave.edupath",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "EduPath uses your microphone to record answers during AI mock interviews."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.kushalpathave.edupath",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow EduPath to access your microphone for AI mock interview voice recording."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c67e71dd-54fb-4c90-8476-667972baede7"
+      }
+    }
+  }
+}
